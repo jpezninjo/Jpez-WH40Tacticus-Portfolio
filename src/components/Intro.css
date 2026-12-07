@@ -1,0 +1,58 @@
+/* ---------- Intro: large picture left, paragraph right ---------- */
+
+.intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: clamp(1.5rem, 5vw, 4rem);
+    align-items: center;
+    margin-bottom: clamp(3rem, 8vw, 6rem);
+}
+
+/* The one memorable detail: a solid offset block behind the hero image. */
+.intro__media {
+    position: relative;
+    isolation: isolate;
+}
+
+.intro__media::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    transform: translate(1rem, 1rem);
+    background: var(--highlight);
+    border-radius: 0.5rem;
+    z-index: -1;
+}
+
+.intro__media img {
+    width: 100%;
+    /*aspect-ratio: 4 / 3;*/
+    /*object-fit: cover;*/
+    border-radius: 0.5rem;
+}
+
+.intro__image-btn {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    border-radius: 0.5rem;
+    cursor: zoom-in;
+}
+
+.intro__text h1 {
+    margin: 0 0 1rem;
+    font-size: clamp(2rem, 4.5vw, 3.4rem);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+
+.intro__text p {
+    margin: 0 0 1rem;
+    max-width: 55ch;
+    color: var(--muted);
+    font-size: 1.05rem;
+}

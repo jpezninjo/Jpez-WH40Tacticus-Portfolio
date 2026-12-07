@@ -1,0 +1,91 @@
+.modal {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    max-width: none;
+    max-height: none;
+    overflow: visible;
+}
+
+.modal::backdrop {
+    background: rgb(70 70 75 / 0.75);
+}
+
+.modal__img {
+    display: block;
+    max-width: 90vw;
+    max-height: 90vh;
+    border-radius: 0.5rem;
+}
+
+/* Largest 16:9 box that fits within 90% of the viewport width and 85% of its height. */
+.modal__video {
+    display: block;
+    width: min(90vw, calc(85vh * 16 / 9));
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 0.5rem;
+    background: #000;
+}
+
+.modal__close {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 0;
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* Stop the page behind the modal from scrolling. */
+body:has(dialog[open]) {
+    overflow: hidden;
+}
+
+.modal__nav {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 2.75rem;
+    height: 2.75rem;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+}
+
+.modal__nav--prev {
+    left: 1rem;
+}
+
+.modal__nav--next {
+    right: 1rem;
+}
+
+.modal__nav:hover,
+.modal__close:hover {
+    background: var(--highlight);
+}
+
+/* On phones, move the arrows below the media so they don't cover it. */
+@media (max-width: 640px) {
+    .modal__nav {
+        top: auto;
+        bottom: 1rem;
+        transform: none;
+    }
+
+    .modal__img {
+        max-height: 75vh;
+    }
+}

@@ -1,0 +1,66 @@
+:root {
+  --bg: #eceef6;
+  --surface: #ffffff;
+  --ink: #161a3c;
+  --muted: #565b80;
+  --accent: #4a3cf0;
+  --highlight: #ffc83d;
+  --line: #d3d7e8;
+
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --max: 72rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Reserve space for the scrollbar so the page never shifts sideways
+   when its height crosses the viewport height. */
+html {
+  scrollbar-gutter: stable;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.page {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(1.5rem, 5vw, 4rem) var(--gutter) 5rem;
+}
+
+/* ---------- Gallery grid: 3 across on desktop, 1 on mobile ---------- */
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 860px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
