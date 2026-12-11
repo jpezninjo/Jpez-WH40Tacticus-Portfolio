@@ -1,9 +1,9 @@
 import './FilterBar.css'
 
 const OPTIONS = [
-    { value: 'all', label: 'All' },
-    { value: 'photo', label: 'Photos' },
+    // { value: 'all', label: 'All' },
     { value: 'video', label: 'Videos' },
+    { value: 'photo', label: 'Photos' },
 ]
 
 export default function FilterBar({ value, onChange, counts }) {

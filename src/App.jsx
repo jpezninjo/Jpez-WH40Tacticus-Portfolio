@@ -7,16 +7,24 @@ import { intro, items } from './data/content.js'
 
 const NO_ITEMS = []
 
+const FILTERS = Object.freeze({
+    all: 'all',
+    photo: 'photo',
+    video: 'video'
+})
+
+const DEFAULT_FILTER = FILTERS.video
+
 export default function App() {
     const [modal, setModal] = useState(null) // { items, index } or null
-    const [filter, setFilter] = useState('all')
+    const [filter, setFilter] = useState(DEFAULT_FILTER)
 
     const counts = {
         all: items.length,
-        photo: items.filter((i) => i.type === 'photo').length,
-        video: items.filter((i) => i.type === 'video').length,
+        photo: items.filter((i) => i.type === FILTERS.photo).length,
+        video: items.filter((i) => i.type === FILTERS.video).length,
     }
-    const visible = filter === 'all' ? items : items.filter((i) => i.type === filter)
+    const visible = filter === FILTERS.all ? items : items.filter((i) => i.type === filter)
 
     useEffect(() => setModal(null), [filter])
 
