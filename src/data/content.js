@@ -44,7 +44,7 @@ export const items = [
   {
     type: 'video',
     url: 'https://youtube.com/shorts/kUrEsFZs0_s?feature=share',
-    caption: 'S114 M3 Mortarion - 928k Hit w/ Laviscus, BossG, St1 Atlacoya',
+    caption: 'Zapspitta’s Quest L2 - 3 Stars w/ A1 BossG, B1 Snotflogga',
   },
   {
     type: 'photo',
@@ -54,7 +54,7 @@ export const items = [
   {
     type: 'video',
     url: 'https://youtube.com/shorts/JPb8p_LDvFc?feature=share',
-    caption: 'Zapspitta’s Quest L2 - 3 Stars w/ A1 BossG, B1 Snotflogga',
+    caption: 'S114 M3 Mortarion - 928k Hit w/ Laviscus, BossG, St1 Atlacoya'
   },
   {
     type: 'photo',
