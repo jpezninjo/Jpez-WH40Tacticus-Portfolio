@@ -23,6 +23,16 @@ export const items = [
   // Newest to oldest
   {
     type: 'video',
+    url: 'https://youtube.com/shorts/ghrI6p2lGrk?feature=share',
+    caption: 'S115 M3 Lion - 525k Hit w/ Laviscus, BossG, Incisus'
+  },
+  {
+    type: 'video',
+    url: 'https://youtube.com/shorts/X2Ea3dPF044?feature=share',
+    caption: 'Saim-Han Elite 5 (SHE 5) - 3 Stars w/ Jain Zar'
+  },
+  {
+    type: 'video',
     url: 'https://youtube.com/shorts/2t3xdS7HjwU?feature=share',
     caption: 'S114 L5 Cawl - 758k Hit w/ Laviscus, BossG, Kharn, Biovore',
   },
