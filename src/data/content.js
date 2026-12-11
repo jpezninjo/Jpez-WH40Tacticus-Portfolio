@@ -5,14 +5,12 @@ export const intro = {
   // Use a path inside /public (e.g. '/images/hero.jpg') or a GitHub raw URL:
   // https://raw.githubusercontent.com/<user>/<repo>/main/images/hero.jpg
   // image: '/images/hero.svg',
-  image: 'https://media.discordapp.net/attachments/910412136918941726/1577815431979344095/recruitment-cv-jpez1.png?ex=6b15e321&is=6b1491a1&hm=fa4501015e198cf5fd84808171289a3e3bb5b4c5ef39667451b4cabfb789e083&format=webp&quality=lossless&width=744&height=1536',
+  image: '/images/recruitment-cv-jpez.png',
   imageAlt: 'Screenshot of my best moment in the game',
   paragraphs: [
     `I min-max tf out of this game across all aspects and game modes.`,
     `In particular I am a LRE and guild raid enjoyer`,
-    `I run ~A1 Lavistodes with Kharn / Boss G and no buffers atm.`,
-    `Currently looking for a guild that will let me nerd out with others... but also let me build some LRE stuff for Farsight.`,
-    `You can have my body, I mean, Planner plans, afterwards`
+    `I run ~A1 Lavistodes with Kharn / Boss G`,
   ],
 }
 
